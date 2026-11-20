@@ -172,3 +172,70 @@ check("演習3 鈴木は名簿にありません", judge(name: "鈴木", in: sco
 //  連鎖して呼ぶ         if (s != null) s.length();        s?.count
 //  標準ライブラリの型    Optional<String>（Java 8 以降）     T? は言語そのものの機能
 //  取り違えたとき        NullPointerException（実行時）      コンパイル時にエラー。! を書いたときだけ実行時に落ちる
+
+// step2
+let taro = scoreOf["電子太郎"]
+print(type(of: taro))
+
+// step3
+let suzuki = scoreOf["鈴木"]
+print(suzuki == nil)
+
+// step4
+print(taro! + 10)
+
+// step5
+let name = "鈴木"
+if let score = scoreOf[name]{
+    print("\(name) is \(score) !")
+}else{
+    print("\(name) doesn't exist.")
+}
+
+// 番外編　無理やり値がないoptional型にアクセスすると
+//let work = scoreOf["鈴木"]!
+
+// 予想
+if let score = scoreOf["山田一郎"]{
+    print(score + 5)
+}else {
+    print("いません")
+}
+
+// 予想２
+if let score = scoreOf["田中"]{
+    print(score+5)
+}else {
+    print("いません")
+}
+
+// 予想３
+let hanako = scoreOf["電子花子"]
+print(hanako == nil)
+
+// 練習１
+if let score = scoreOf["山田一郎"] {
+    print("山田一郎は\(score)点です")
+}else {
+    print("山田一郎は名簿にありません")
+}
+
+// 練習２
+let who = "田中"
+if let score = scoreOf[who]{
+    print("\(who)は\(score)点です")
+}else {
+    print("\(who)は名簿にありません")
+}
+
+// 練習３
+let student = "電子花子"
+if let score = scoreOf[student] {
+    if score >= 60{
+        print("合格です")
+    }else{
+        print("再テストです")
+    }
+}else {
+    print("名簿にありません")
+}
