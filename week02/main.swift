@@ -239,3 +239,40 @@ if let score = scoreOf[student] {
 }else {
     print("名簿にありません")
 }
+
+let friend = "佐藤みなみ"
+if let score = scoreOf[friend]{
+    print("\(friend)は\(score)点です")
+}else {
+    print("\(friend)は名簿にありません")
+}
+
+let guest = "高橋"
+if let score = scoreOf[guest]{
+    print("\(guest)は\(score)点です")
+}else {
+    print("\(guest)は名簿にありません")
+}
+
+let mumber = "グエン・アン"
+if let score = scoreOf[mumber] {
+    print("\(mumber)は\(score)点です")
+}else {
+    print("\(mumber)は名簿にありません")
+}
+
+let guestScore = scoreOf["鈴木"] ?? 0
+print(guestScore)
+print(type(of: guestScore))
+
+let taroPoint = scoreOf["電子太郎"] ?? 0
+print(taroPoint)
+
+//var yamadaScore = -1
+//var suzukiPoint = -1
+
+//var yamadaScore = scoreOf["山田一郎"] ?? 0
+//print("山田一郎は\(yamadaScore)点")
+//var suzukiPoint = scoreOf["鈴木"] ?? 0
+//print("鈴木は名簿に無いので\(suzukiPoint)点")
+
